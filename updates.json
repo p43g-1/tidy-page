@@ -109,6 +109,10 @@
         {
           "version": "0.2.22",
           "update_link": "https://p43g-1.github.io/tidy-page/tidy-page-0.2.22.xpi"
+        },
+        {
+          "version": "0.2.23",
+          "update_link": "https://p43g-1.github.io/tidy-page/tidy-page-0.2.23.xpi"
         }
       ]
     }
